@@ -1,6 +1,6 @@
 Welcome to the Cospaces wiki!
 
-<iframe width="640" height="480" frameBorder="0" src="https://edu.cospaces.io/WTC-SSA"></iframe>
+[코로나19(COVID-19) DNA와 변종 바이러스(Variant virus)](https://edu.cospaces.io/WTC-SSA)">
 
 
 [Covid-19 3D](https://www.turbosquid.com/ko/3d-model/coronavirus?synonym=covid-19)
